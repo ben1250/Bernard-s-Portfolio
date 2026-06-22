@@ -116,14 +116,6 @@ export default function Contact() {
               })}
             </div>
 
-            <GlassCard hover={false} className="p-0 overflow-hidden h-48 sm:h-56">
-              <div className="relative w-full h-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
-                <HiLocationMarker className="w-12 h-12 text-slate-400 dark:text-slate-600" />
-                <p className="absolute bottom-4 left-4 right-4 text-center text-sm text-slate-500 dark:text-slate-400 glass rounded-lg py-2 px-3">
-                  Map placeholder — add your location embed here
-                </p>
-              </div>
-            </GlassCard>
           </div>
 
           <GlassCard hover={false} className="p-6 sm:p-8">
