@@ -2,7 +2,7 @@ export const profile = {
   name: 'Bernard Brian Malili',
   initials: 'BM',
   status: 'Student',
-  profileImage: '/src/assets/profile-placeholder.svg',
+  profileImage: '/src/assets/ben.jpeg',
   heroRoles: [
     'Computer Science Student',
     'Machine Learning Enthusiast',
