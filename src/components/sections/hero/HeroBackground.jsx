@@ -3,37 +3,34 @@ import { motion } from 'framer-motion'
 export default function HeroBackground() {
   return (
     <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 via-indigo-50/30 to-violet-100/40 dark:from-slate-950 dark:via-indigo-950/50 dark:to-slate-950" />
+      {/* Crimson Core Glow */}
+      <div
+        className="absolute inset-0 z-0"
+        style={{
+          background:
+            'linear-gradient(0deg, rgba(0,0,0,0.6), rgba(0,0,0,0.6)), radial-gradient(68% 58% at 50% 50%, #c81e3a 0%, #a51d35 16%, #7d1a2f 32%, #591828 46%, #3c1722 60%, #2a151d 72%, #1f1317 84%, #141013 94%, #0a0a0a 100%), radial-gradient(90% 75% at 50% 50%, rgba(228,42,66,0.06) 0%, rgba(228,42,66,0) 55%), radial-gradient(150% 120% at 8% 8%, rgba(0,0,0,0) 42%, #0b0a0a 82%, #070707 100%), radial-gradient(150% 120% at 92% 92%, rgba(0,0,0,0) 42%, #0b0a0a 82%, #070707 100%), radial-gradient(60% 50% at 50% 60%, rgba(240,60,80,0.06), rgba(0,0,0,0) 60%), #050505',
+        }}
+      />
 
-      <motion.div
-        animate={{ backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'] }}
-        transition={{ duration: 14, repeat: Infinity, ease: 'linear' }}
-        className="absolute inset-0 opacity-40 dark:opacity-25"
+      {/* Soft vignette to blend edges */}
+      <div
+        className="absolute inset-0 z-0 pointer-events-none"
         style={{
           backgroundImage:
-            'linear-gradient(135deg, #312e81 0%, #4f46e5 30%, #7c3aed 60%, #312e81 100%)',
-          backgroundSize: '280% 280%',
+            'radial-gradient(circle at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%)',
+          opacity: 0.95,
         }}
       />
 
-      <div className="absolute inset-0 bg-slate-50/90 dark:bg-slate-950/92 backdrop-blur-3xl" />
-
-      {/* Cyber grid accent */}
-      <div
-        className="absolute inset-0 opacity-[0.04] dark:opacity-[0.07]"
+      {/* Subtle animated glow accent */}
+      <motion.div
+        animate={{ opacity: [0.3, 0.5, 0.3] }}
+        transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
+        className="absolute inset-0 z-0"
         style={{
-          backgroundImage: `
-            linear-gradient(rgba(99, 102, 241, 0.5) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(99, 102, 241, 0.5) 1px, transparent 1px)
-          `,
-          backgroundSize: '48px 48px',
+          background: 'radial-gradient(circle at 50% 30%, rgba(200, 30, 58, 0.1) 0%, transparent 70%)',
         }}
-        aria-hidden
       />
-
-      <div className="absolute -top-24 left-1/4 h-80 w-80 rounded-full bg-indigo-500/25 blur-3xl dark:bg-indigo-600/20" />
-      <div className="absolute bottom-0 right-1/4 h-96 w-96 rounded-full bg-violet-500/20 blur-3xl dark:bg-violet-600/15" />
-      <div className="absolute top-1/2 left-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-500/10 blur-3xl" />
     </div>
   )
 }

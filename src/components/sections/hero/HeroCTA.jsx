@@ -16,9 +16,9 @@ export default function HeroCTA() {
       <motion.a
         href="/cv.pdf"
         download
-        whileHover={{ scale: 1.03, boxShadow: '0 0 28px rgba(99, 102, 241, 0.45)' }}
+        whileHover={{ scale: 1.03, boxShadow: '0 0 28px rgba(200, 30, 58, 0.45)' }}
         whileTap={{ scale: 0.98 }}
-        className={`${buttonBase} border border-indigo-400/20 bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-lg shadow-indigo-500/25 hover:from-indigo-500 hover:to-violet-500`}
+        className={`${buttonBase} border border-red-600/20 bg-gradient-to-r from-red-600 to-red-700 text-white shadow-lg shadow-red-600/25 hover:from-red-500 hover:to-red-600`}
       >
         <FaDownload className="h-4 w-4 shrink-0" aria-hidden />
         Download CV
@@ -28,9 +28,9 @@ export default function HeroCTA() {
         href="#contact"
         whileHover={{ scale: 1.03 }}
         whileTap={{ scale: 0.98 }}
-        className={`${buttonBase} glass border border-indigo-500/20 text-slate-800 hover:border-indigo-500/50 hover:shadow-lg hover:shadow-indigo-500/10 dark:text-slate-100`}
+        className={`${buttonBase} glass border border-red-600/20 text-white hover:border-red-600/50 hover:shadow-lg hover:shadow-red-600/10 dark:text-slate-100`}
       >
-        <HiMail className="h-5 w-5 shrink-0 text-indigo-600 dark:text-indigo-400" aria-hidden />
+        <HiMail className="h-5 w-5 shrink-0 text-red-500 dark:text-red-400" aria-hidden />
         Contact Me
       </motion.a>
     </motion.div>

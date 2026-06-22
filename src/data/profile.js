@@ -2,6 +2,7 @@ export const profile = {
   name: 'Bernard Brian Malili',
   initials: 'BM',
   status: 'Student',
+  profileImage: '/src/assets/profile-placeholder.svg',
   heroRoles: [
     'Computer Science Student',
     'Machine Learning Enthusiast',
@@ -18,8 +19,7 @@ export const profile = {
     turning complex problems into clean, user-focused solutions.`,
   interests: [
     'Web Development',
-    'Artificial Intelligence',
-    'Machine Learning',
-    'Software Engineering',
+    'Networking',
+    'Cybersecurity',
   ],
 }

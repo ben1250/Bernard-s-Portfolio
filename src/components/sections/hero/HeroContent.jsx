@@ -8,7 +8,7 @@ export default function HeroContent() {
         initial={{ opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2 }}
-        className="mb-5 inline-block rounded-full border border-indigo-500/25 bg-indigo-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:border-indigo-400/30 dark:bg-indigo-500/15 dark:text-indigo-300"
+        className="mb-5 inline-block rounded-full border border-red-600/25 bg-red-600/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-red-600 dark:border-red-600/30 dark:bg-red-600/15 dark:text-red-300"
       >
         {profile.status}
       </motion.span>
@@ -17,7 +17,7 @@ export default function HeroContent() {
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.28, duration: 0.5 }}
-        className="mb-6 text-4xl font-bold leading-[1.1] tracking-tight text-slate-900 dark:text-white sm:text-5xl md:text-6xl"
+        className="mb-6 text-4xl font-bold leading-[1.1] tracking-tight text-white dark:text-white sm:text-5xl md:text-6xl"
       >
         {profile.name}
       </motion.h1>
@@ -34,8 +34,8 @@ export default function HeroContent() {
             key={role}
             className={`text-sm leading-snug sm:text-base ${
               index === 0
-                ? 'font-semibold text-slate-800 dark:text-slate-100'
-                : 'font-medium text-slate-600 dark:text-slate-400'
+                ? 'font-semibold text-slate-100 dark:text-slate-100'
+                : 'font-medium text-slate-400 dark:text-slate-400'
             }`}
           >
             {role}

@@ -31,7 +31,7 @@ export function HeroFloatingSocial() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={label}
-          className={`hidden lg:flex absolute p-4 rounded-2xl glass shadow-lg text-slate-700 dark:text-slate-200 hover:text-indigo-500 dark:hover:text-indigo-400 hover:shadow-indigo-500/20 transition-colors ${
+          className={`hidden lg:flex absolute p-4 rounded-2xl glass shadow-lg text-slate-700 dark:text-slate-200 hover:text-red-600 dark:hover:text-red-400 hover:shadow-red-600/20 transition-colors ${
             i === 0 ? 'left-8 xl:left-16 top-[38%]' : 'right-8 xl:right-16 top-[48%]'
           }`}
         >
@@ -54,7 +54,7 @@ export function HeroInlineSocial({ className = '' }) {
           aria-label={label}
           whileHover={{ scale: 1.1, y: -2 }}
           whileTap={{ scale: 0.95 }}
-          className="rounded-xl border border-indigo-500/15 bg-white/50 p-3 text-slate-600 backdrop-blur-sm transition-colors hover:border-indigo-500/40 hover:text-indigo-600 dark:bg-slate-800/50 dark:text-slate-300 dark:hover:text-indigo-400"
+          className="rounded-xl border border-red-600/15 bg-black/50 p-3 text-slate-600 backdrop-blur-sm transition-colors hover:border-red-600/40 hover:text-red-600 dark:bg-black/50 dark:text-slate-300 dark:hover:text-red-400"
         >
           <Icon className="h-5 w-5" />
         </motion.a>
